@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethan's Disney Vacation Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <h1>🏰 Ethan's Disney Vacation Planner</h1>
+
+    <p class="tagline">
+    Plan the magic before you arrive ✨
+    </p>
+
+    <div class="planner">
+
+        <label for="destination">Destination</label>
+
+        <select id="destination">
+            <option value="wdw">Walt Disney World</option>
+            <option value="dlr">Disneyland Resort</option>
+        </select>
+
+        <label for="checkIn">Check-In Date</label>
+
+        <input type="date" id="checkin">
+
+        <label for="adults">Adults</label>
+
+        <input type="number" id="adults" min="1" value="2">
+
+        <label for="children">Children</label>
+
+        <input type="number" id="children" min="0" value="0">
+
+        <button id="calculateBtn">
+            Calculate Vacation
+        </button>
+
+        <h2 id="result">Estimated Cost: $0</h2>
+
+        <div id="summary"></div>
+
+        <h2 id="countdown">
+            Countdown: --
+        </h2>
+
+        <label for="park">Choose Your Disney Park</label>
+
+        <select id="park">
+            <option value="magic">Magic Kingdom</option>
+            <option value="epcot">EPCOT</option>
+            <option value="hollywood">Hollywood Studios</option>
+            <option value="animal">Animal Kingdom</option>
+        </select>
+
+        <label for="days">Number of Days</label>
+
+        <input type="number" id="days" min="1" value="3">
+
+        <label for="resort">Resort Category</label>
+
+        <select id="resort">
+            <option value="150">Value Resort ($150/night)</option>
+            <option value="275">Moderate Resort ($275/night)</option>
+            <option value="450">Deluxe Resort ($450/night)</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="dining">
+            Add Disney Dining Plan
+        </label>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+<footer>
+    <p>Created by Ethan Lawson © 2026</p>
+</footer>
+
+</html>
